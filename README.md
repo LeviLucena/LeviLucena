@@ -47,7 +47,7 @@ Enjoying this project? Buy me a coffee ☕
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-759%20hrs%209%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-759%20hrs%2028%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -92,21 +92,21 @@ Sunday                   1890 commits        █████░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Other                    7 hrs 11 mins       ██████████████████░░░░░░░   70.19 % 
-Markdown                 1 hr 33 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
-Python                   30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
-TypeScript               18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
-Bash                     13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.19 % 
+Other                    6 hrs 31 mins       █████████████████░░░░░░░░   68.88 % 
+Markdown                 1 hr 33 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
+Python                   24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
+TypeScript               18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.21 % 
+Bash                     13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
 
 🐱‍💻 Projects: 
-observer-sessions        6 hrs 30 mins       ████████████████░░░░░░░░░   63.41 % 
-Espelho-de-raio-X        49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.08 % 
-Salux CRM                40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.59 % 
-avatar-ai-platform       34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.66 % 
-Downloads                19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.10 % 
+observer-sessions        5 hrs 51 mins       ███████████████░░░░░░░░░░   61.89 % 
+Espelho-de-raio-X        49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.74 % 
+Salux CRM                40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
+avatar-ai-platform       34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
+Downloads                14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.49 % 
 
 💻 Operating System: 
-Windows                  10 hrs 15 mins      █████████████████████████   100.00 % 
+Windows                  9 hrs 28 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -126,7 +126,7 @@ PHP                      7 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/LeviLucena/LeviLucena/main/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 07:28:50 UTC
+ Last Updated on 29/11/2026 07:01:03 UTC
 <!--END_SECTION:waka-->
 
 
