@@ -57,32 +57,32 @@ Enjoying this project? Buy me a coffee ☕
 
 > 📦 3.0 MB Used in GitHub's Storage 
  > 
-> 🏆 737 Contributions in the Year 2026
+> 🏆 740 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
 > 📜 65 Public Repositories 
  > 
-> 🔑 58 Private Repositories 
+> 🔑 59 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2303 commits        ██████░░░░░░░░░░░░░░░░░░░   23.20 % 
-🌆 Daytime                3725 commits        █████████░░░░░░░░░░░░░░░░   37.53 % 
-🌃 Evening                3579 commits        █████████░░░░░░░░░░░░░░░░   36.06 % 
+🌞 Morning                2305 commits        ██████░░░░░░░░░░░░░░░░░░░   23.22 % 
+🌆 Daytime                3725 commits        █████████░░░░░░░░░░░░░░░░   37.52 % 
+🌃 Evening                3579 commits        █████████░░░░░░░░░░░░░░░░   36.05 % 
 🌙 Night                  318 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   1687 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.00 % 
+Monday                   1687 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.99 % 
 Tuesday                  653 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.58 % 
 Wednesday                988 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.95 % 
-Thursday                 1000 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.08 % 
-Friday                   1684 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.97 % 
+Thursday                 1000 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
+Friday                   1684 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.96 % 
 Saturday                 2023 commits        █████░░░░░░░░░░░░░░░░░░░░   20.38 % 
-Sunday                   1890 commits        █████░░░░░░░░░░░░░░░░░░░░   19.04 % 
+Sunday                   1892 commits        █████░░░░░░░░░░░░░░░░░░░░   19.06 % 
 ```
 
 
@@ -92,31 +92,31 @@ Sunday                   1890 commits        █████░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Other                    6 hrs 31 mins       █████████████████░░░░░░░░   68.88 % 
-Markdown                 1 hr 33 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
-Python                   24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
-TypeScript               18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.21 % 
-Bash                     13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
+Other                    7 hrs 4 mins        ██████████████████░░░░░░░   71.91 % 
+Markdown                 1 hr 7 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.37 % 
+TypeScript               32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.47 % 
+Python                   30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.25 % 
+Bash                     13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
 
 🐱‍💻 Projects: 
-observer-sessions        5 hrs 51 mins       ███████████████░░░░░░░░░░   61.89 % 
-Espelho-de-raio-X        49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.74 % 
-Salux CRM                40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
-avatar-ai-platform       34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
-Downloads                14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.49 % 
+observer-sessions        6 hrs 37 mins       █████████████████░░░░░░░░   67.46 % 
+Salux CRM                40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.87 % 
+avatar-ai-platform       34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.90 % 
+agent-office             15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
+Espelho-de-raio-X        14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
 
 💻 Operating System: 
-Windows                  9 hrs 28 mins       █████████████████████████   100.00 % 
+Windows                  9 hrs 49 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               42 repos            █████████░░░░░░░░░░░░░░░░   34.71 % 
-Python                   29 repos            ██████░░░░░░░░░░░░░░░░░░░   23.97 % 
-HTML                     26 repos            █████░░░░░░░░░░░░░░░░░░░░   21.49 % 
-JavaScript               8 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.61 % 
-PHP                      7 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.79 % 
+TypeScript               42 repos            █████████░░░░░░░░░░░░░░░░   34.43 % 
+Python                   30 repos            ██████░░░░░░░░░░░░░░░░░░░   24.59 % 
+HTML                     26 repos            █████░░░░░░░░░░░░░░░░░░░░   21.31 % 
+JavaScript               8 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
+PHP                      7 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.74 % 
 ```
 
 
@@ -126,7 +126,7 @@ PHP                      7 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/LeviLucena/LeviLucena/main/assets/bar_graph.png)
 
 
- Last Updated on 29/11/2026 07:01:03 UTC
+ Last Updated on 30/11/2026 07:48:48 UTC
 <!--END_SECTION:waka-->
 
 
