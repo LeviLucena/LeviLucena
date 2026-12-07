@@ -47,7 +47,7 @@ Enjoying this project? Buy me a coffee ☕
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-773%20hrs%2021%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-775%20hrs%206%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -92,21 +92,21 @@ Sunday                   1892 commits        █████░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Other                    27 hrs 7 mins       ████████████████░░░░░░░░░   63.33 % 
-Markdown                 4 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.77 % 
-JavaScript               3 hrs 4 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.19 % 
-HTML                     2 hrs 39 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.22 % 
-Python                   1 hr 56 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.54 % 
+Other                    37 hrs 21 mins      █████████████████░░░░░░░░   68.18 % 
+Markdown                 4 hrs 55 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.98 % 
+JavaScript               3 hrs 37 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
+HTML                     2 hrs 55 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
+Python                   2 hrs 36 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.75 % 
 
 🐱‍💻 Projects: 
-observer-sessions        24 hrs 54 mins      ███████████████░░░░░░░░░░   58.14 % 
-Jogo                     3 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.01 % 
-agent-office             2 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.69 % 
-atlas-corpo-humano       2 hrs 17 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
-frani                    1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.07 % 
+observer-sessions        29 hrs 15 mins      █████████████░░░░░░░░░░░░   53.39 % 
+Jogo                     9 hrs 7 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.66 % 
+agent-office             2 hrs 36 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
+atlas-corpo-humano       2 hrs 17 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 % 
+NewProject               1 hr 59 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
 
 💻 Operating System: 
-Windows                  42 hrs 49 mins      █████████████████████████   100.00 % 
+Windows                  54 hrs 47 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -126,7 +126,7 @@ PHP                      7 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/LeviLucena/LeviLucena/main/assets/bar_graph.png)
 
 
- Last Updated on 06/12/2026 07:06:00 UTC
+ Last Updated on 07/12/2026 07:43:30 UTC
 <!--END_SECTION:waka-->
 
 
