@@ -47,7 +47,7 @@ Enjoying this project? Buy me a coffee ☕
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-800%20hrs%2035%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-801%20hrs%2057%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -57,32 +57,32 @@ Enjoying this project? Buy me a coffee ☕
 
 > 📦 3.0 MB Used in GitHub's Storage 
  > 
-> 🏆 754 Contributions in the Year 2026
+> 🏆 760 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 65 Public Repositories 
+> 📜 66 Public Repositories 
  > 
 > 🔑 61 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2311 commits        ██████░░░░░░░░░░░░░░░░░░░   23.24 % 
-🌆 Daytime                3733 commits        █████████░░░░░░░░░░░░░░░░   37.55 % 
-🌃 Evening                3580 commits        █████████░░░░░░░░░░░░░░░░   36.01 % 
+🌞 Morning                2311 commits        ██████░░░░░░░░░░░░░░░░░░░   23.23 % 
+🌆 Daytime                3733 commits        █████████░░░░░░░░░░░░░░░░   37.53 % 
+🌃 Evening                3585 commits        █████████░░░░░░░░░░░░░░░░   36.04 % 
 🌙 Night                  318 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   1690 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.00 % 
-Tuesday                  654 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.58 % 
-Wednesday                992 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.98 % 
-Thursday                 1001 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
-Friday                   1689 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.99 % 
-Saturday                 2023 commits        █████░░░░░░░░░░░░░░░░░░░░   20.35 % 
-Sunday                   1893 commits        █████░░░░░░░░░░░░░░░░░░░░   19.04 % 
+Monday                   1690 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.99 % 
+Tuesday                  659 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.63 % 
+Wednesday                992 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.97 % 
+Thursday                 1001 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.06 % 
+Friday                   1689 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.98 % 
+Saturday                 2023 commits        █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
+Sunday                   1893 commits        █████░░░░░░░░░░░░░░░░░░░░   19.03 % 
 ```
 
 
@@ -92,31 +92,31 @@ Sunday                   1893 commits        █████░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Other                    35 hrs 8 mins       ███████████████░░░░░░░░░░   60.97 % 
-HTML                     7 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
-Markdown                 6 hrs 54 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.99 % 
-Python                   3 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
-JavaScript               3 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
+Other                    35 hrs 2 mins       █████████████████░░░░░░░░   66.59 % 
+HTML                     7 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
+Markdown                 4 hrs 11 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.98 % 
+JavaScript               2 hrs 40 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.08 % 
+Python                   2 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.09 % 
 
 🐱‍💻 Projects: 
-observer-sessions        26 hrs 14 mins      ███████████░░░░░░░░░░░░░░   45.55 % 
-Jogo                     19 hrs              ████████░░░░░░░░░░░░░░░░░   32.99 % 
-VigiliaASCII             2 hrs 26 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 % 
-Elderly-Vision           52 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
-app_android              43 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
+observer-sessions        25 hrs 1 min        ████████████░░░░░░░░░░░░░   47.56 % 
+Jogo                     16 hrs 27 mins      ████████░░░░░░░░░░░░░░░░░   31.27 % 
+VigiliaASCII             1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
+Elderly-Vision           52 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
+teste_catacumbas_jogo    42 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
 
 💻 Operating System: 
-Windows                  57 hrs 37 mins      █████████████████████████   100.00 % 
+Windows                  52 hrs 37 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               42 repos            ████████░░░░░░░░░░░░░░░░░   33.87 % 
-Python                   30 repos            ██████░░░░░░░░░░░░░░░░░░░   24.19 % 
-HTML                     27 repos            █████░░░░░░░░░░░░░░░░░░░░   21.77 % 
-JavaScript               9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.26 % 
-PHP                      7 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.65 % 
+TypeScript               42 repos            ████████░░░░░░░░░░░░░░░░░   33.60 % 
+Python                   31 repos            ██████░░░░░░░░░░░░░░░░░░░   24.80 % 
+HTML                     27 repos            █████░░░░░░░░░░░░░░░░░░░░   21.60 % 
+JavaScript               9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.20 % 
+PHP                      7 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.60 % 
 ```
 
 
@@ -126,7 +126,7 @@ PHP                      7 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/LeviLucena/LeviLucena/main/assets/bar_graph.png)
 
 
- Last Updated on 15/12/2026 19:21:24 UTC
+ Last Updated on 16/12/2026 11:40:22 UTC
 <!--END_SECTION:waka-->
 
 
