@@ -47,7 +47,7 @@ Enjoying this project? Buy me a coffee ☕
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-802%20hrs%2038%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-804%20hrs%2011%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -92,21 +92,21 @@ Sunday                   1893 commits        █████░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Other                    35 hrs 2 mins       █████████████████░░░░░░░░   66.59 % 
-HTML                     7 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
-Markdown                 4 hrs 11 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.98 % 
-JavaScript               2 hrs 40 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.08 % 
-Python                   2 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.09 % 
+Other                    39 hrs 54 mins      █████████████████░░░░░░░░   69.80 % 
+HTML                     7 hrs 51 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.74 % 
+Markdown                 3 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.49 % 
+JavaScript               2 hrs 38 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.63 % 
+Python                   2 hrs 29 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 % 
 
 🐱‍💻 Projects: 
-observer-sessions        25 hrs 1 min        ████████████░░░░░░░░░░░░░   47.56 % 
-Jogo                     16 hrs 27 mins      ████████░░░░░░░░░░░░░░░░░   31.27 % 
-VigiliaASCII             1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
-Elderly-Vision           52 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
-teste_catacumbas_jogo    42 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
+observer-sessions        26 hrs 56 mins      ████████████░░░░░░░░░░░░░   47.13 % 
+Jogo                     18 hrs 5 mins       ████████░░░░░░░░░░░░░░░░░   31.64 % 
+VigiliaASCII             1 hr 9 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
+obra-vision-poc          1 hr 1 min          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
+Elderly-Vision           52 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.54 % 
 
 💻 Operating System: 
-Windows                  52 hrs 37 mins      █████████████████████████   100.00 % 
+Windows                  57 hrs 10 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -126,7 +126,7 @@ PHP                      7 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/LeviLucena/LeviLucena/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 05:35:22 UTC
+ Last Updated on 18/12/2026 05:00:13 UTC
 <!--END_SECTION:waka-->
 
 
