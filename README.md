@@ -47,7 +47,7 @@ Enjoying this project? Buy me a coffee ☕
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-805%20hrs%2015%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-806%20hrs%2040%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -92,21 +92,21 @@ Sunday                   1893 commits        █████░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Other                    35 hrs 24 mins      ███████████████████░░░░░░   75.27 % 
-HTML                     5 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
-Python                   2 hrs 1 min         █░░░░░░░░░░░░░░░░░░░░░░░░   04.29 % 
-JavaScript               1 hr 55 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.09 % 
-Markdown                 1 hr 37 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.44 % 
+Other                    33 hrs 32 mins      ████████████████████░░░░░   80.09 % 
+HTML                     3 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.39 % 
+Markdown                 2 hrs 4 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.97 % 
+JavaScript               1 hr 19 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.15 % 
+Python                   48 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
 
 🐱‍💻 Projects: 
-observer-sessions        22 hrs 26 mins      ████████████░░░░░░░░░░░░░   47.69 % 
-Jogo                     14 hrs 27 mins      ████████░░░░░░░░░░░░░░░░░   30.74 % 
-VigiliaASCII             1 hr 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
-teste_catedral_jogo      1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
-obra-vision-poc          1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
+observer-sessions        20 hrs 3 mins       ████████████░░░░░░░░░░░░░   47.88 % 
+Jogo                     12 hrs 7 mins       ███████░░░░░░░░░░░░░░░░░░   28.93 % 
+obra-vision-poc          1 hr 6 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
+teste_catedral_jogo      1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.60 % 
+VigiliaASCII             54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
 
 💻 Operating System: 
-Windows                  47 hrs 3 mins       █████████████████████████   100.00 % 
+Windows                  41 hrs 52 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -126,7 +126,7 @@ Swift                    1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/LeviLucena/LeviLucena/main/assets/bar_graph.png)
 
 
- Last Updated on 19/12/2026 04:52:51 UTC
+ Last Updated on 20/12/2026 04:42:27 UTC
 <!--END_SECTION:waka-->
 
 
