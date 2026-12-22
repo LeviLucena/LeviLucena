@@ -47,7 +47,7 @@ Enjoying this project? Buy me a coffee ☕
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-807%20hrs%2010%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-807%20hrs%2053%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -65,50 +65,6 @@ Enjoying this project? Buy me a coffee ☕
  > 
 > 🔑 62 Private Repositories 
  > 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                2313 commits        ██████░░░░░░░░░░░░░░░░░░░   23.25 % 
-🌆 Daytime                3733 commits        █████████░░░░░░░░░░░░░░░░   37.52 % 
-🌃 Evening                3585 commits        █████████░░░░░░░░░░░░░░░░   36.03 % 
-🌙 Night                  318 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
-```
-📅 **I'm Most Productive on Saturday** 
-
-```text
-Monday                   1690 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.99 % 
-Tuesday                  659 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
-Wednesday                993 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.98 % 
-Thursday                 1001 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.06 % 
-Friday                   1690 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.99 % 
-Saturday                 2023 commits        █████░░░░░░░░░░░░░░░░░░░░   20.33 % 
-Sunday                   1893 commits        █████░░░░░░░░░░░░░░░░░░░░   19.03 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: America/Sao_Paulo
-
-💬 Programming Languages: 
-Other                    27 hrs 15 mins      ███████████████████░░░░░░   77.08 % 
-HTML                     3 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.96 % 
-Markdown                 2 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
-JavaScript               1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.01 % 
-Python                   48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.28 % 
-
-🐱‍💻 Projects: 
-observer-sessions        16 hrs 19 mins      ████████████░░░░░░░░░░░░░   46.17 % 
-Jogo                     9 hrs 20 mins       ███████░░░░░░░░░░░░░░░░░░   26.41 % 
-frani                    1 hr 16 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
-obra-vision-poc          1 hr 6 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.13 % 
-teste_catedral_jogo      1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
-
-💻 Operating System: 
-Windows                  35 hrs 22 mins      █████████████████████████   100.00 % 
-```
-
 **I Mostly Code in TypeScript** 
 
 ```text
@@ -126,7 +82,7 @@ Swift                    1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/LeviLucena/LeviLucena/main/assets/bar_graph.png)
 
 
- Last Updated on 21/12/2026 05:07:36 UTC
+ Last Updated on 22/12/2026 06:26:48 UTC
 <!--END_SECTION:waka-->
 
 
